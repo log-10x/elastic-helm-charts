@@ -26,7 +26,7 @@ tenx:
 | `receive` | Filter mode. Drops events per local or centralized policy |
 | `optimize` | Filter and losslessly compact events |
 
-The [samples](samples) directory holds a complete values file for each mode.
+The [samples](samples) directory holds a complete values file for each mode. Replace or delete the `licenseJwt` placeholder before installing.
 
 ## Charts
 

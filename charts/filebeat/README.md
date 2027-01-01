@@ -18,7 +18,7 @@ tenx:
   runtimeName: "my-filebeat-instance"
 ```
 
-By default the chart sends logs to Elasticsearch with the credentials in the `elasticsearch-master-credentials` Secret.
+By default the chart sends logs to Elasticsearch with the credentials in the `elasticsearch-master-credentials` Secret and the CA certificate in the `elasticsearch-master-certs` Secret.
 
 ### Log10x Modes
 
@@ -94,7 +94,7 @@ The DaemonSet is on by default and collects logs from every node. Set `deploymen
 
 ### Samples
 
-The [samples](../../samples/) directory holds a values file for each mode:
+The [samples](../../samples/) directory holds a values file for each mode. Replace or delete the `licenseJwt` placeholder before installing.
 
 - `filebeat-report.yaml`: metrics only
 - `filebeat-receive.yaml`: filter

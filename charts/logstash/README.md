@@ -77,7 +77,7 @@ To write the pipelines by hand, set `tenx.pipeline.managed: false` and supply `l
 
 ### Ports
 
-The sidecar listens on 5046 and writes back to 5045. The stock Logstash image uses 5044.
+The sidecar listens on 5046 and writes back to 5045. The stock Logstash image uses 5044, so keep `tenx.inputPort` on a different port.
 
 Set the ports with `tenx.inputPort` and `tenx.outputPort`. With a git or volume config, set the same port in both places.
 
