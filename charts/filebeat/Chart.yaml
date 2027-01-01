@@ -7,7 +7,7 @@ keywords:
   - logging
   - elastic
   - filebeat
-version: 1.5.3
+version: 1.5.4
 appVersion: 1.1.183
 icon: https://raw.githubusercontent.com/log-10x/elastic-helm-charts/main/icon.png
 home: https://github.com/log-10x/elastic-helm-charts
@@ -21,6 +21,4 @@ maintainers:
 annotations:
   artifacthub.io/changes: |
     - kind: changed
-      description: "The default image is log10x/filebeat-10x:1.1.183-native, engine release 1.1.183."
-    - kind: changed
-      description: "The licence text describes the built-in Free tier: with no licence the engine runs on up to 10 nodes, airgapped."
+      description: "Documentation text."

@@ -1,6 +1,6 @@
 # Default
 
-This example deploy Logstash 8.5.1 using [default values][].
+This example deploys Logstash 8.5.1 using [default values][].
 
 
 ## Usage
@@ -13,5 +13,5 @@ This example deploy Logstash 8.5.1 using [default values][].
 You can also run [goss integration tests][] using `make test`
 
 
-[goss integration tests]: https://github.com/elastic/helm-charts/tree/main/logstash/examples/default/test/goss.yaml
-[default values]: https://github.com/elastic/helm-charts/tree/main/logstash/values.yaml
+[goss integration tests]: ./test/goss.yaml
+[default values]: ../../values.yaml
