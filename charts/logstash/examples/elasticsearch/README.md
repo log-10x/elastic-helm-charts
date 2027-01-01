@@ -1,6 +1,6 @@
 # Elasticsearch
 
-This example deploy Logstash 8.5.1 which connects to Elasticsearch (see
+This example deploys Logstash 8.5.1 which connects to Elasticsearch (see
 [values][]).
 
 
@@ -24,5 +24,5 @@ You can also run [goss integration tests][] using `make test`
 
 
 [elasticsearch helm chart]: https://github.com/elastic/helm-charts/tree/main/elasticsearch/examples/default/
-[goss integration tests]: https://github.com/elastic/helm-charts/tree/main/logstash/examples/elasticsearch/test/goss.yaml
-[values]: https://github.com/elastic/helm-charts/tree/main/logstash/examples/elasticsearch/values.yaml
+[goss integration tests]: ./test/goss.yaml
+[values]: ./values.yaml
